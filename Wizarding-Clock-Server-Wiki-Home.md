@@ -1,4 +1,3 @@
-# Wizarding Clock Server Wiki Home
 Welcome to the wiki home for the server component of the Wizarding Clock project. 
 ## Overview
 The server component manages:
