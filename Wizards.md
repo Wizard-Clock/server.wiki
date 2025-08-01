@@ -7,13 +7,19 @@ There are three different roles that a user can be assigned:
 - Admin
   - Has access to every tab (clock, wizards. locations, and server settings).
   - Allowed to use the mobile app (Pocket Watch) used for user location reporting.
+  - Methods of location reporting:
+    - Can be assigned to an Admin or User as a "follower", allowing them to have the same location reported as the admin/user they are set to follow.
+    - Can login to the mobile app (Pocket Watch) and use it for location reporting.
 - User
   - Has access only the clock, not including the "Clock Face Management" section.
   - Allowed to use the mobile app (Pocket Watch).
+  - Methods of location reporting:
+    - Can be assigned to an Admin or User as a "follower", allowing them to have the same location reported as the admin/user they are set to follow.
+    - Can login to the mobile app (Pocket Watch) and use it for location reporting.
 - Child
   - Has access only the clock, not including the "Clock Face Management" section.
   - **Not allowed** to use the mobile app (Pocket Watch).
-  - Two methods of location reporting:
+  - Methods of location reporting:
     - Can be assigned to an Admin or User as a "follower", allowing them to have the same location reported as the admin/user they are set to follow.
     - _TO BE IMPLEMENTED_: Location can be manually set in the web console.
 ## Actions
