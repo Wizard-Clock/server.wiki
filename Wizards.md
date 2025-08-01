@@ -1,7 +1,7 @@
 ## Overview
 The wizards are the key element of this application, as they are the users. Each wizard is given a hand on the clock face. Once they log into the mobile application (Pocket Watch) and start the location reporting feature, if they enter a location that is linked to a position on the clock face, their hand is updated to point at that location.
 ## Screenshot of Tab
-![full-tab](https://github.com/user-attachments/assets/92148ee7-1516-4d3b-bd2a-a5c2f657f9d4)
+![full-wizards-tab](https://github.com/user-attachments/assets/4bb61886-e9f1-41f1-b5b7-a3e69ca8e642)
 ## Wizard (User) Roles
 There are three different roles that a user can be assigned:
 - Admin
@@ -14,15 +14,16 @@ There are three different roles that a user can be assigned:
   - Has access only the clock, not including the "Clock Face Management" section.
   - **Not allowed** to use the mobile app (Pocket Watch).
   - Two methods of location reporting:
+    - Can be assigned to an Admin or User as a "follower", allowing them to have the same location reported as the admin/user they are set to follow.
     - _TO BE IMPLEMENTED_: Location can be manually set in the web console.
-    - _TO BE IMPLEMENTED_: Can be assigned to an Admin or User as a "follower", allowing them to have the same location reported as the admin/user they are set to follow.
 ## Actions
 ### Adding/Registering a Wizard (Add User)
 The steps to adding a wizard is as follows.
 1. Navigate to the Wizards Tab.
 2. Select the "Add Wizard" Button.
 3. Fill out the "Add Wizard" Form. 
-    - All the fields are required and validated before a successful submission is possible.
+    - All the fields except for the "Is Follower?" checkbox are required and validated before a successful submission is possible.
+    - If the "Is Follower?" checkbox is selected, a new dropdown of all valid "Lead Wizard"s is displayed. A lead wizard must be selected in order for the user that is a follower to have their location updated.
 ### Editing a Wizard (Edit)
 The edit wizard form is the same visually as the "Add Wizard" form, but with the field pre-populated with the wizard selected to be edited. All field rules are are identical.
 ### Deleting a Wizard (Delete)
